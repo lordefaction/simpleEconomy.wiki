@@ -1,6 +1,10 @@
 # SimpleEconomy commands
 
+
+
 ##User's commands
+
+Simples tra
 
 ### /Money
 Display your actual balance.
@@ -20,11 +24,11 @@ Pay the specified sum to the indicate player.
 ### /money reload
 Reload the plugin configuration
 
-## /money give <player> <amount>
+### /money give <player> <amount>
 Give the specified sum to a player.
 
-## /money take<player> <amount>
+### /money take<player> <amount>
 Remove the specified sum to a player.
 
-## /money set <player> <amount>
+### /money set <player> <amount>
 Define the balance for the specified player.
