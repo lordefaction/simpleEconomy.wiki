@@ -4,31 +4,48 @@
 
 ##User's commands
 
-Simples tra
 
-### /Money
-Display your actual balance.
+### /money
+Display plugin informations
+
+### /money help
+Display the commands list.
+
+### /balance
+Display your balance.
 
 ### /Balance <player>
 Display the balance of another player.
 
-### /Help
-Display the commands list.
+### /money pay <player> <amount>
+Pay a player.
 
-### /pay <player> <amount>
-Pay the specified sum to the indicate player.
+### /money top
+Display the 5 richest players.
 
+### /money rank
+Display you rank in money top.
 
 ## Admin's commands
 
+
 ### /money reload
-Reload the plugin configuration
+Reload plugin configuration.
+
+### /money save
+Save actual configuration into data files.
 
 ### /money give <player> <amount>
-Give the specified sum to a player.
+Give some money to a player.
 
-### /money take<player> <amount>
-Remove the specified sum to a player.
+### /money take <player> <amount>
+Withdraw some money to a player.
 
 ### /money set <player> <amount>
 Define the balance for the specified player.
+
+### /money create <name>
+Create an admin account.
+
+### /money remove <name>
+Remove an admin account.
