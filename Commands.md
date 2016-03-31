@@ -17,7 +17,7 @@ Display your balance.
 ### /balance \<player\>
 Display the balance of another player.
 
-### /money pay <player> <amount>
+### /money pay \<player\> \<amount\>
 Pay a player.
 
 ### /money top
@@ -35,17 +35,17 @@ Reload plugin configuration.
 ### /money save
 Save actual configuration into data files.
 
-### /money give <player> <amount>
+### /money give \<player\> \<amount\>
 Give some money to a player.
 
-### /money take <player> <amount>
+### /money take \<player\> \<amount\>
 Withdraw some money to a player.
 
-### /money set <player> <amount>
+### /money set \<player\> \<amount\>
 Define the balance for the specified player.
 
-### /money create <name>
+### /money create \<name\>
 Create an admin account.
 
-### /money remove <name>
+### /money remove \<name\>
 Remove an admin account.
