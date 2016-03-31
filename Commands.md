@@ -9,7 +9,7 @@
 Display plugin informations
 
 ### /money help
-Display the commands list.
+Display simpleEconomy commands.
 
 ### /balance [player]
 Display your or another player's balance.
