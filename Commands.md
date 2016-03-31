@@ -11,11 +11,8 @@ Display plugin informations
 ### /money help
 Display the commands list.
 
-### /balance
-Display your balance.
-
-### /balance \<player\>
-Display the balance of another player.
+### /balance [<player>]
+Display your or another player's balance.
 
 ### /money pay \<player\> \<amount\>
 Pay a player.
