@@ -14,7 +14,7 @@ Display the commands list.
 ### /balance
 Display your balance.
 
-### /Balance <player>
+### /balance <player>
 Display the balance of another player.
 
 ### /money pay <player> <amount>
